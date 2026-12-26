@@ -2,7 +2,7 @@
 
 **Embedded systems engineer**, based in the Paris area. I write firmware in C and automate the tests that check it on real hardware.
 
-I graduated in 2026 with a double engineering degree in real-time embedded systems (ENSIM, France and ESPRIT, Tunisia). I then finished a six-month internship at STMicroelectronics, testing and validating AUTOSAR drivers on automotive microcontrollers.
+I graduated in 2026 with a double engineering degree in real-time embedded systems (ENSIM, France and ESPRIT, Tunisia). My final-year internship was six months at STMicroelectronics, testing and validating AUTOSAR drivers on automotive microcontrollers.
 
 **Available now for a permanent junior position anywhere in France.** [Contact me on LinkedIn](https://www.linkedin.com/in/chahine-chebbi)
 
